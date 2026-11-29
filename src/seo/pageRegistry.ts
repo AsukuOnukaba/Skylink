@@ -271,6 +271,7 @@ export function listPublicPages(): PageSeoRecord[] {
       `Privacy — ${site.brandName}`,
       `How ${site.brandName} handles information on this website, including contact channels and analytics when they are active.`,
       {
+        indexable: false,
         breadcrumbs: [
           crumb("Home", "/", siteOrigin),
           crumb("Privacy"),
@@ -285,6 +286,7 @@ export function listPublicPages(): PageSeoRecord[] {
       `Terms of use — ${site.brandName}`,
       `Website terms for ${site.brandName}. Installation work is confirmed separately from browsing this site.`,
       {
+        indexable: false,
         breadcrumbs: [
           crumb("Home", "/", siteOrigin),
           crumb("Terms"),

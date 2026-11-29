@@ -59,11 +59,11 @@ export function applyDocumentMeta(page: PageSeoRecord): void {
   const { indexingEnabled, siteOrigin } = resolveIndexing({ failClosed: false });
   const robots = robotsContentForPage(page.indexable);
   const canonical =
-    indexingEnabled && siteOrigin
+    indexingEnabled && siteOrigin && page.indexable
       ? absoluteUrl(siteOrigin, page.path)
       : null;
   const ogImage =
-    page.ogImagePath && siteOrigin && indexingEnabled
+    page.ogImagePath && siteOrigin && indexingEnabled && page.indexable
       ? absoluteUrl(siteOrigin, page.ogImagePath)
       : null;
 
@@ -90,11 +90,11 @@ export function serializeHeadTags(page: PageSeoRecord): string {
   const { indexingEnabled, siteOrigin } = resolveIndexing({ failClosed: false });
   const robots = robotsContentForPage(page.indexable);
   const canonical =
-    indexingEnabled && siteOrigin
+    indexingEnabled && siteOrigin && page.indexable
       ? absoluteUrl(siteOrigin, page.path)
       : null;
   const ogImage =
-    page.ogImagePath && siteOrigin && indexingEnabled
+    page.ogImagePath && siteOrigin && indexingEnabled && page.indexable
       ? absoluteUrl(siteOrigin, page.ogImagePath)
       : null;
 

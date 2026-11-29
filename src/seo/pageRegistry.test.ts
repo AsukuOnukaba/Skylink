@@ -101,5 +101,9 @@ describe("pageRegistry", () => {
     expect(pages.every((p) => p.title.length > 5 && p.description.length > 20)).toBe(
       true,
     );
+    expect(pages.find((p) => p.path === "/terms")?.indexable).toBe(false);
+    expect(pages.find((p) => p.path === "/privacy")?.indexable).toBe(false);
+    expect(entries).not.toContain("https://www.example.com/terms");
+    expect(entries).not.toContain("https://www.example.com/privacy");
   });
 });
