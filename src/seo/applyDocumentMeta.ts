@@ -72,15 +72,19 @@ export function applyDocumentMeta(page: PageSeoRecord): void {
   upsertMeta("name", "robots", robots);
   upsertLink("canonical", canonical);
 
+  upsertMeta("property", "og:site_name", "Skylink");
+  upsertMeta("property", "og:locale", "en_NG");
   upsertMeta("property", "og:type", "website");
   upsertMeta("property", "og:title", page.title);
   upsertMeta("property", "og:description", page.description);
   upsertMeta("property", "og:url", canonical);
   upsertMeta("property", "og:image", ogImage);
+  upsertMeta("property", "og:image:alt", page.title);
   upsertMeta("name", "twitter:card", ogImage ? "summary_large_image" : "summary");
   upsertMeta("name", "twitter:title", page.title);
   upsertMeta("name", "twitter:description", page.description);
   upsertMeta("name", "twitter:image", ogImage);
+  upsertMeta("name", "twitter:image:alt", page.title);
 
   upsertJsonLd(page.jsonLd);
 }
@@ -108,6 +112,8 @@ export function serializeHeadTags(page: PageSeoRecord): string {
     `<title>${escapeAttr(page.title)}</title>`,
     `<meta name="description" content="${escapeAttr(page.description)}" />`,
     `<meta name="robots" content="${escapeAttr(robots)}" />`,
+    `<meta property="og:site_name" content="Skylink" />`,
+    `<meta property="og:locale" content="en_NG" />`,
   ];
   if (canonical) {
     parts.push(`<link rel="canonical" href="${escapeAttr(canonical)}" />`);
@@ -118,6 +124,9 @@ export function serializeHeadTags(page: PageSeoRecord): string {
   );
   parts.push(
     `<meta property="og:description" content="${escapeAttr(page.description)}" />`,
+  );
+  parts.push(
+    `<meta property="og:image:alt" content="${escapeAttr(page.title)}" />`,
   );
   if (canonical) {
     parts.push(
@@ -140,6 +149,9 @@ export function serializeHeadTags(page: PageSeoRecord): string {
   );
   parts.push(
     `<meta name="twitter:description" content="${escapeAttr(page.description)}" />`,
+  );
+  parts.push(
+    `<meta name="twitter:image:alt" content="${escapeAttr(page.title)}" />`,
   );
 
   for (const block of page.jsonLd) {

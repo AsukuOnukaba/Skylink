@@ -15,7 +15,7 @@ describe("jsonLd builders", () => {
     expect(org["@type"]).toBe("Organization");
     expect(site["@type"]).toBe("WebSite");
     expect(org.telephone).toBe("+2349060976424");
-    expect(org.email).toBe("info@skylink.com");
+    expect(org.email).toBe("skylinkglobalnetwork@gmail.com");
     expect(org).not.toHaveProperty("address");
     expect(org.contactPoint).toEqual([
       {
@@ -24,7 +24,7 @@ describe("jsonLd builders", () => {
         areaServed: "NG",
         availableLanguage: ["en"],
         telephone: "+2349060976424",
-        email: "info@skylink.com",
+        email: "skylinkglobalnetwork@gmail.com",
       },
     ]);
   });

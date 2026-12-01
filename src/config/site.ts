@@ -14,7 +14,7 @@ export const site = {
   siteUrl: parseSiteOrigin(import.meta.env.VITE_SITE_URL ?? "") ?? "",
   phoneE164: "+2349060976424",
   phoneDisplay: "+234 906 097 6424",
-  email: "info@skylink.com",
+  email: "skylinkglobalnetwork@gmail.com",
   hours: "Mon–Sat, 08:00–18:00 (WAT)",
   /** Neutral draft only; OD-02 owns the approved phrase. */
   relationshipPhrase:

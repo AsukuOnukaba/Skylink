@@ -35,7 +35,7 @@ Application source lives under `src/`. Production client build output is `dist/s
 
 - Do **not** edit `../CompanyWeb/` from this project.
 - Do not copy DataGram logos, credentials, analytics ids, prices, or marketing copy.
-- Contact details in `src/config/site.ts` follow the OD-01 register (`info@skylink.com` until the owner replaces it).
+- Contact details in `src/config/site.ts` use the owner-confirmed public email (`skylinkglobalnetwork@gmail.com`).
 
 ## Scripts
 
@@ -88,4 +88,4 @@ Originals live in `media-originals/`. Brand logo originals live in `brand-assets
 
 ## Current phase
 
-**Production on Vercel; launch readiness = no-go (18 Nov 2026).** Catalogue includes services, priced products, locations, Nigeria guide, support, installation examples, and gallery. Phone, WhatsApp, and `info@skylink.com` are the published contact channels. Forms off. Analytics off. Indexing off. Remaining blockers: authorised deploy of Run 1+2 fixes, OD-10 confirmation, OD-07/15 delivery, OD-16 WAF, OD-13 analytics decision, Search Console, and CP-F owner go/no-go. Full gate: `../planning/skylink/12-final-launch-readiness-report.md`.
+**Production on Vercel; launch readiness = no-go (18 Nov 2026).** Catalogue includes services, priced products, locations, Nigeria guide, support, installation examples, and gallery. Phone, WhatsApp, and `skylinkglobalnetwork@gmail.com` are the published contact channels. Forms off. Analytics off. Indexing off. Remaining blockers: authorised deploy of Run 1+2 fixes, OD-10 confirmation, OD-07/15 delivery, OD-16 WAF, OD-13 analytics decision, Search Console, and CP-F owner go/no-go. Full gate: `../planning/skylink/12-final-launch-readiness-report.md`.
