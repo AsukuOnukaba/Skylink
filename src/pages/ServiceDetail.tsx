@@ -72,6 +72,26 @@ export function ServiceDetail() {
           </Container>
         </section>
 
+        {maritimePage ? (
+          <section aria-labelledby="maritime-planning-heading" className="bg-slate-100 py-[var(--space-section)]">
+            <Container className="max-w-4xl">
+              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-sky-700">Before you enquire</p>
+              <h2 id="maritime-planning-heading" className="mt-2 text-2xl font-bold text-navy-950">Separate the connection, the installation and the plan</h2>
+              <div className="mt-4 grid gap-5 text-base leading-relaxed text-slate-700 md:grid-cols-2">
+                <p>The terminal and accessories are one part of a vessel project. Mounting, cable routing, protection and power are installation decisions. Router placement, access points and network separation are onboard networking decisions. The Starlink subscription is a separate account and plan decision; its current terms and eligibility must be confirmed for the waters where the vessel operates.</p>
+                <p>For an initial quotation conversation, share the vessel type, number of vessels, usual operating area, likely onboard users, current connectivity problem, equipment already available and the installation or support needed. Photos of possible mounting areas and a simple deck or power note can help, but do not send sensitive vessel identifiers unless they are needed later.</p>
+              </div>
+              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                <TextLink to="/services/boat-installation">Boat installation</TextLink>
+                <TextLink to="/services/marine-sdwan">Marine network design</TextLink>
+                <TextLink to="/services/offshore-hse">Offshore HSE support</TextLink>
+                <TextLink to="/blog/starlink-maritime-nigeria-planning-checklist">Maritime planning checklist</TextLink>
+                <TextLink to="/contact?intent=quote&service=maritime-offshore">Start a marine enquiry</TextLink>
+              </div>
+            </Container>
+          </section>
+        ) : null}
+
         {(service.suitableFor.length > 0 || service.inclusions.length > 0) ? (
           <section aria-labelledby="service-fit-heading" className="bg-slate-100 py-[var(--space-section)]">
             <Container>
