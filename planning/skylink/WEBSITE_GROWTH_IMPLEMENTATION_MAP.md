@@ -4,7 +4,7 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 
 | Requirement | Existing implementation | Status | Recommended action | Files affected | Owner input |
 |---|---|---|---|---|---|
-| Maritime/offshore hub | `/services/maritime-offshore` and related service/article registries | Needs improvement | Add clear scope, plan/equipment boundaries and links to related maritime services and guides | `src/data/services.ts`, `src/pages/ServiceDetail.tsx` | Confirm service boundaries and approved claims |
+| Maritime/offshore hub | `/services/maritime-offshore` and related service/article registries | Implemented | Maintain source-backed plan guidance and related links | `src/data/services.ts`, `src/pages/ServiceDetail.tsx` | Confirm service boundaries and approved claims |
 | Inland versus ocean guidance | `/blog/starlink-inland-ocean-plan-guide-nigeria` now covers Local Priority, Global Priority, Roam/coastal distinctions and plan-versus-equipment decisions, with Starlink Help Center sources | Implemented | Recheck wording when Starlink changes plan terms | `src/data/articles/articles-maritime.ts` | Confirm current plan/account assumptions |
 | Vessel connectivity brief | Existing generic quote/survey form with maritime-specific message prompt | Implemented but disabled | Keep submission gated until delivery is verified | `src/components/enquiry/EnquiryForm.tsx` | Confirm recipients and required vessel fields |
 | Onboard Wi-Fi planning | Existing Wi-Fi networking service, marine SD-WAN content and maritime checklist cover placement, power, users and routing; hub links to checklist | Implemented through existing resources | Improve only if an owner-approved gap is identified; do not duplicate | `src/data/services.ts`, `src/data/articles/articles-maritime.ts`, `src/pages/ServiceDetail.tsx` | Approve operational guidance |
@@ -15,6 +15,16 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 | Search/social visibility | Canonical, sitemap, robots and metadata infrastructure exists | Already implemented | Validate production output after maritime changes | `src/seo/`, `src/config/seo.ts` | Search-console account access |
 | Location pages | Dynamic location registry and routes exist | Needs improvement | Improve Lagos, Abuja and Port Harcourt copy only where evidence supports it | `src/data/locations.ts` | Confirm service coverage |
 | Images | Responsive image manifest and descriptive alts exist | Needs improvement | Audit maritime image dimensions, filenames and alt text | `src/data/image-manifest.json`, `public/images/` | Approve project imagery |
+
+## Phase 3 residential, business and remote-site additions
+
+| Requirement | Existing implementation | Status | Recommended action | Files affected | Owner input |
+|---|---|---|---|---|---|
+| Service explanations | Residential, business, Wi-Fi and backup-power records already expose audience, scope, preparation and limitations | Implemented with targeted additions | Keep explanations tied to real quotation factors | `src/data/services.ts`, `src/pages/ServiceDetail.tsx` | Confirm service boundaries |
+| Kit selection | Existing equipment comparison article and product catalogue cover Mini, Standard and Performance classes | Needs improvement | Keep the existing guide and verify current manufacturer details before further edits | `src/data/articles/`, `src/data/products.ts` | Confirm current product availability |
+| Wi-Fi checklist | Wi-Fi service and whole-premises/dead-zone articles exist | Implemented | Use the new checklist on the service page; avoid duplicate guide | `src/pages/ServiceDetail.tsx`, `src/data/articles/` | None |
+| Backup-power worksheet | Backup-power service and power-planning article exist | Implemented | Use the lightweight printable checklist; no runtime guarantee | `src/pages/ServiceDetail.tsx`, `src/data/articles/` | Electrical scope and electrician confirmation |
+| Business failover/remote sites | Business connectivity and failover articles exist | Implemented | Link the service checklist and retain no-uptime-guarantee wording | `src/pages/ServiceDetail.tsx`, `src/data/articles/` | Confirm network support boundaries |
 
 ## Dependency order
 
