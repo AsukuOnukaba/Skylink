@@ -60,9 +60,16 @@ function whatsappHref(
 ): string {
   const base = site.social.whatsapp;
   if (!base) return "";
-  const parts = [`Hello ${site.brandName}, I would like to enquire.`];
-  parts.push(`Type: ${intent}`);
-  if (serviceSlug) parts.push(`Service: ${serviceSlug}`);
+  const service = publishedServices().find((item) => item.slug === serviceSlug);
+  const greeting = serviceSlug === "maritime-offshore"
+    ? `Hello ${site.brandName}, I would like to enquire about Starlink installation or connectivity for a vessel.`
+    : serviceSlug === "business-connectivity" || serviceSlug === "enterprise-plans"
+      ? `Hello ${site.brandName}, I would like to discuss Starlink connectivity for our business${locationLabel ? ` in ${locationLabel}` : ""}.`
+      : serviceSlug === "support" || intent === "survey"
+        ? `Hello ${site.brandName}, I need assistance with an existing Starlink installation.`
+        : `Hello ${site.brandName}, I'd like to enquire about Starlink installation${locationLabel ? ` for my property in ${locationLabel}` : ""}.`;
+  const parts = [greeting, `Type: ${intent}`];
+  if (service) parts.push(`Service: ${service.title}`);
   if (productSlug) parts.push(`Product: ${productSlug}`);
   if (locationLabel) parts.push(`Location: ${locationLabel}`);
   const sep = base.includes("?") ? "&" : "?";

@@ -79,6 +79,14 @@ function resolveProductSlug(raw: string | undefined): string {
   return publishedProducts().some((p) => p.slug === slug) ? slug : "";
 }
 
+function serviceMessagePrompt(serviceSlug: string, kind: EnquiryKind): string {
+  if (kind === "product") return "Tell us the equipment or accessory, quantity, delivery or installation location, and whether installation is required.";
+  if (serviceSlug === "maritime-offshore") return "For a vessel enquiry, include vessel type, number of vessels, general operating area, likely onboard users, existing equipment, connectivity or networking needs, and installation or support required.";
+  if (["business-connectivity", "enterprise-plans", "wisp-setup"].includes(serviceSlug)) return "For a business enquiry, include company name, installation location, user or site count, whether this is primary or backup connectivity, your existing internet, and Wi-Fi or network requirements.";
+  if (["support", "relocation"].includes(serviceSlug)) return "For support or relocation, include equipment type, current location, the general issue or move, and the assistance required.";
+  return "For a residential enquiry, include the installation location, property type, equipment ownership, installation needs, and any roof or estate access considerations.";
+}
+
 function issueToFieldError(issue: string): { field?: keyof FieldErrors; message: string } {
   const [pathPart, ...rest] = issue.split(":");
   const message = rest.join(":").trim() || issue;
@@ -117,6 +125,7 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
   const initialProduct = resolveProductSlug(prefill?.productSlug);
   const initialLocation = prefill?.locationLabel?.trim() ?? "";
   const maritimeBrief = initialService === "maritime-offshore";
+  const messagePrompt = serviceMessagePrompt(initialService, kind);
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -521,7 +530,7 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
             disabled={submitting}
             placeholder={
               maritimeBrief
-                ? "For a vessel enquiry, include vessel type, number of vessels, operating area, likely onboard users, current connectivity problem, equipment already available, and installation or support needed."
+                ? messagePrompt
                 : "Optional details about the site, timing, or questions"
             }
           />
@@ -536,6 +545,8 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
             <p className="mt-1 text-xs text-slate-500">
               A useful first brief includes vessel type, operating area, user count, existing equipment and the connectivity requirement. Do not include sensitive vessel identifiers unless requested later.
             </p>
+          ) : initialService ? (
+            <p className="mt-1 text-xs text-slate-500">{messagePrompt}</p>
           ) : null}
         </div>
       </div>

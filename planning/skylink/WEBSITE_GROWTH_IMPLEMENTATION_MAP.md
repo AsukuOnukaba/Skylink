@@ -35,6 +35,14 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 | About/trust | About page describes scope and boundaries | Implemented | Preserve no-history/no-certification claims and keep contact/service links | `src/pages/About.tsx`, `src/config/site.ts` | Confirm any future claims |
 | Testimonials/reviews | No permission-cleared testimonials or verified review URL found | Needs owner input | Do not display placeholders; add only approved feedback | None currently | Authentic feedback, consent and verified review URL |
 
+## Phase 5 service-specific enquiries
+
+| Requirement | Existing implementation | Status | Recommended action | Files affected | Owner input |
+|---|---|---|---|---|---|
+| Service-specific prompts | Shared `EnquiryForm` with service/product prefill and free-text message | Implemented | Keep prompts concise and service-aware; retain shared API schema | `src/components/enquiry/EnquiryForm.tsx` | Confirm final fields |
+| WhatsApp messages | Contact flow builds encoded messages from approved WhatsApp number | Implemented | Maintain page-aware greetings without personal data in URLs | `src/pages/Contact.tsx`, `src/config/whatsapp.ts` | None |
+| Delivery | `/api/enquiry` validates and calls configured delivery adapter; feature gate remains off | Not activation-ready | Verify recipient/provider credentials and durable handoff before enabling | `api/enquiry.ts`, `src/shared/processEnquiry.ts`, `src/shared/enquiryDelivery.ts` | Provider credentials and recipients |
+
 ## Dependency order
 
 1. Confirm claims, plan wording, recipients and approved imagery.
