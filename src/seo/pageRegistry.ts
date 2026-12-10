@@ -381,6 +381,7 @@ function locationPage(
     prerender: true,
     indexable: place.indexable,
     lastModified: place.contentUpdatedAt,
+    ogImagePath: place.imageSrc,
     breadcrumbs: crumbs,
     jsonLd,
   };

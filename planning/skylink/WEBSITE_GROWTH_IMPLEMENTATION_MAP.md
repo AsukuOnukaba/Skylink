@@ -43,6 +43,17 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 | WhatsApp messages | Contact flow builds encoded messages from approved WhatsApp number | Implemented | Maintain page-aware greetings without personal data in URLs | `src/pages/Contact.tsx`, `src/config/whatsapp.ts` | None |
 | Delivery | `/api/enquiry` validates and calls configured delivery adapter; feature gate remains off | Not activation-ready | Verify recipient/provider credentials and durable handoff before enabling | `api/enquiry.ts`, `src/shared/processEnquiry.ts`, `src/shared/enquiryDelivery.ts` | Provider credentials and recipients |
 
+## Phase 6 digital visibility and local SEO
+
+| Requirement | Existing implementation | Status | Recommended action | Files affected | Owner input |
+|---|---|---|---|---|---|
+| Canonical/robots/sitemap | Production SEO gate, canonical URLs, robots and sitemap generator | Implemented | Validate production artefacts after releases | `src/config/seo.ts`, `src/seo/` | Search Console access already configured |
+| Social previews | Shared prerender metadata for title, description, URL, image and X card | Implemented; location image defect fixed | Keep approved assets and validate initial HTML | `src/seo/applyDocumentMeta.ts`, `src/seo/pageRegistry.ts` | None |
+| Bing Webmaster Tools | No verification token or authenticated account state in repository | Owner setup required | Add owner-controlled verification method only when supplied; submit sitemap manually | `public/`, deployment configuration | Bing account/token |
+| Google Business Profile | Website identity and service areas are documented; account state is external | Owner verification required | Keep website name/contact/area wording consistent; do not create duplicate profile | `src/config/site.ts`, `src/data/locations.ts` | Verified GBP access and profile URL |
+| Lagos/Abuja/Port Harcourt pages | Canonical pages include local context, services, FAQs and quote links | Implemented | Maintain evidence-based local copy | `src/data/locations.ts`, `src/pages/LocationDetail.tsx` | Confirm future coverage changes |
+| Image SEO | Responsive image manifest and descriptive alt text exist | Implemented; location OG images now emitted | Continue asset audit when new images are added | `src/data/image-manifest.json`, `src/seo/pageRegistry.ts` | Image permissions |
+
 ## Dependency order
 
 1. Confirm claims, plan wording, recipients and approved imagery.
