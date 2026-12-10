@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.skylink.ng/sitemap.xml
+# Sitemap omitted: production indexing is not enabled (OD-10 / VITE_ALLOW_INDEXING).

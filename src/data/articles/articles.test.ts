@@ -12,17 +12,17 @@ const CATEGORY_TARGETS: Record<string, number> = {
   troubleshooting: 15,
   business: 15,
   local: 10,
-  maritime: 10,
+  maritime: 11,
   news: 10,
   forecast: 5,
 };
 
 describe("articles catalogue", () => {
-  it("publishes 100 unique research IDs and slugs", () => {
+  it("publishes 101 unique research IDs and slugs", () => {
     const articles = publishedArticles();
-    expect(articles).toHaveLength(100);
-    expect(new Set(articles.map((a) => a.slug)).size).toBe(100);
-    expect(new Set(articles.map((a) => a.researchId)).size).toBe(100);
+    expect(articles).toHaveLength(101);
+    expect(new Set(articles.map((a) => a.slug)).size).toBe(101);
+    expect(new Set(articles.map((a) => a.researchId)).size).toBe(101);
     expect(articles.every((a) => a.indexable)).toBe(true);
   });
 
@@ -62,9 +62,9 @@ describe("articles catalogue", () => {
 
   it("exposes public /blog paths for every published article", () => {
     const paths = publicArticlePaths();
-    expect(paths).toHaveLength(100);
+    expect(paths).toHaveLength(101);
     expect(paths.every((path) => path.startsWith("/blog/"))).toBe(true);
-    expect(new Set(paths).size).toBe(100);
+    expect(new Set(paths).size).toBe(101);
   });
 
   it("emits Article JSON-LD with dates and canonical URL", () => {

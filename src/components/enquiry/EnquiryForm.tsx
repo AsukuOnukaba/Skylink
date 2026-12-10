@@ -116,6 +116,7 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
   const initialService = resolveServiceSlug(prefill?.serviceSlug);
   const initialProduct = resolveProductSlug(prefill?.productSlug);
   const initialLocation = prefill?.locationLabel?.trim() ?? "";
+  const maritimeBrief = initialService === "maritime-offshore";
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -518,7 +519,11 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
             }
             onChange={(e) => setMessage(e.target.value)}
             disabled={submitting}
-            placeholder="Optional details about the site, timing, or questions"
+            placeholder={
+              maritimeBrief
+                ? "For a vessel enquiry, include vessel type, number of vessels, operating area, likely onboard users, current connectivity problem, equipment already available, and installation or support needed."
+                : "Optional details about the site, timing, or questions"
+            }
           />
           {fieldErrors.message ? (
             <p
@@ -526,6 +531,10 @@ export function EnquiryForm({ kind, prefill }: EnquiryFormProps) {
               className="mt-1 text-sm text-danger"
             >
               {fieldErrors.message}
+            </p>
+          ) : maritimeBrief ? (
+            <p className="mt-1 text-xs text-slate-500">
+              A useful first brief includes vessel type, operating area, user count, existing equipment and the connectivity requirement. Do not include sensitive vessel identifiers unless requested later.
             </p>
           ) : null}
         </div>
