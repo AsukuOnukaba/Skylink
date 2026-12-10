@@ -60,3 +60,9 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 2. Improve maritime hub navigation and add the two customer resources.
 3. Extend the enquiry interface while keeping submission feature-gated.
 4. Validate metadata, links, prerender output and tests.
+
+## Final release-readiness verification (2026-12-10)
+
+The Phase 2 maritime hub, inland/ocean plan guidance, maritime enquiry prompts and onboard Wi-Fi guidance are implemented and covered by the focused verification run. Phase 3 customer preparation resources, Phase 4 guide/project navigation and Phase 5 service-aware enquiry/WhatsApp messaging are also present. The Phase 6 location Open Graph image defect is fixed and production prerender output was regenerated successfully.
+
+The online enquiry delivery gate remains intentionally disabled pending owner-controlled recipient/provider credentials and an end-to-end notification test. No deployment or external account changes were performed.
