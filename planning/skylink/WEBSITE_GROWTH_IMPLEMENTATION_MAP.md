@@ -26,6 +26,15 @@ This map records the Phase 1 assessment against the December growth plan. The PD
 | Backup-power worksheet | Backup-power service and power-planning article exist | Implemented | Use the lightweight printable checklist; no runtime guarantee | `src/pages/ServiceDetail.tsx`, `src/data/articles/` | Electrical scope and electrician confirmation |
 | Business failover/remote sites | Business connectivity and failover articles exist | Implemented | Link the service checklist and retain no-uptime-guarantee wording | `src/pages/ServiceDetail.tsx`, `src/data/articles/` | Confirm network support boundaries |
 
+## Phase 4 customer guides and trust
+
+| Requirement | Existing implementation | Status | Recommended action | Files affected | Owner input |
+|---|---|---|---|---|---|
+| Customer guide discovery | `/guide/starlink-nigeria` and 100+ article registry | Implemented | Use topic links on the guide; do not duplicate articles | `src/pages/Guide.tsx`, `src/data/articles/` | None |
+| Gallery/project discovery | `/gallery`, `/our-work`, verified field records | Implemented | Keep factual records and add category navigation | `src/pages/Gallery.tsx`, `src/pages/OurWork.tsx`, `src/data/work.ts` | Photo permissions already documented; add only new approvals |
+| About/trust | About page describes scope and boundaries | Implemented | Preserve no-history/no-certification claims and keep contact/service links | `src/pages/About.tsx`, `src/config/site.ts` | Confirm any future claims |
+| Testimonials/reviews | No permission-cleared testimonials or verified review URL found | Needs owner input | Do not display placeholders; add only approved feedback | None currently | Authentic feedback, consent and verified review URL |
+
 ## Dependency order
 
 1. Confirm claims, plan wording, recipients and approved imagery.

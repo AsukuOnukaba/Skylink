@@ -60,6 +60,24 @@ export function Guide() {
                 ))}
               </ol>
             </nav>
+            <section aria-labelledby="quick-answers-heading" className="mt-10">
+              <h2 id="quick-answers-heading" className="text-2xl font-bold text-navy-950">Find a quick answer</h2>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">Start with the question closest to your situation. These links use existing guides and articles rather than repeating the full article library.</p>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {[
+                  ["Preparing for installation", "/blog/starlink-installation-checklist-nigeria"],
+                  ["Choosing equipment", "/blog/starlink-mini-vs-standard-nigeria"],
+                  ["Power cuts and generators", "/blog/starlink-generator-inverter-power-nigeria"],
+                  ["Wi-Fi dead zones", "/blog/starlink-wifi-dead-zones-nigeria"],
+                  ["Router placement", "/blog/starlink-router-placement-nigeria"],
+                  ["Moving a kit", "/blog/starlink-relocation-nigeria"],
+                  ["Basic troubleshooting", "/blog/starlink-troubleshooting-slow-nigeria"],
+                  ["Cable and equipment checks", "/blog/starlink-cable-disconnected-nigeria"],
+                  ["Business preparation", "/blog/starlink-office-business-installation-nigeria"],
+                  ["Maritime preparation", "/blog/starlink-maritime-nigeria-planning-checklist"],
+                ].map(([label, to]) => <li key={to}><TextLink to={to}>{label}</TextLink></li>)}
+              </ul>
+            </section>
           </Container>
         </section>
 

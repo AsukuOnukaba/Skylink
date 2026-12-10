@@ -29,6 +29,12 @@ export function OurWork() {
               carried out under the DataGram name. They are not Skylink case
               studies, and details the source does not give are not filled in.
             </p>
+            <nav aria-label="Installation example categories" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <TextLink to="/services/residential-installation">Residential</TextLink>
+              <TextLink to="/services/business-connectivity">Business</TextLink>
+              <TextLink to="/services/maritime-offshore">Maritime/offshore</TextLink>
+              <TextLink to="/services/wifi-networking">Wi-Fi and networking</TextLink>
+            </nav>
           </Container>
         </section>
         <section className="bg-slate-100 py-[var(--space-section)]">
