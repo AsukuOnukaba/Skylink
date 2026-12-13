@@ -4,6 +4,8 @@
 
 The shared `EnquiryForm` validates with `src/shared/enquirySchema.ts`, submits to `POST /api/enquiry` through `submitEnquiry`, and reports accepted, validation, delivery, unavailable and network outcomes separately. The API delegates to `processEnquiry` and a configured delivery adapter. The `VITE_ENQUIRY_FORMS_ENABLED` gate remains the public activation switch.
 
+The approved public enquiry recipient is `skylinkglobalnetwork@gmail.com`, recorded in `.env.example` as `ENQUIRY_TO_EMAIL`. This is a recipient setting only: `ENQUIRY_FROM_EMAIL` must be a provider-verified sender address and is intentionally unset here. The email delivery adapter remains unconfigured until provider credentials and an authorised end-to-end delivery test are completed.
+
 ## Changes made
 
 - Added service-aware message prompts for residential, business/enterprise, maritime, product, support and relocation contexts without changing the API payload contract.
