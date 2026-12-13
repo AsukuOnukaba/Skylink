@@ -723,5 +723,11 @@
         "webp": "/images/work/warri-houseboat.w480.webp"
       }
     ]
+  },
+  "/images/PortharcourtInstallation.png": {
+    "src": "/images/PortharcourtInstallation.png",
+    "width": 1152,
+    "height": 2048,
+    "variants": []
   }
 }

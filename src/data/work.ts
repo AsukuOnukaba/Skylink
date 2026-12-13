@@ -10,8 +10,9 @@ export type WorkProject = {
 };
 
 /**
- * Field photographs and notes from the DataGram installation library.
- * Shown with permission. They record DataGram jobs, not Skylink case studies.
+ * Field photographs and notes used as installation references. Existing records
+ * from the DataGram installation library are labelled as such; owner-supplied
+ * images retain only the facts provided with the image.
  */
 export const workProjects: WorkProject[] = [
   {
@@ -59,8 +60,8 @@ export const workProjects: WorkProject[] = [
     imageSrc: "/images/work/enval.jpeg",
     imageAlt:
       "Starlink high-performance terminal at an Enval Nigeria Ltd site",
-    servicePath: "/services/business-connectivity",
-    serviceLabel: "Business connectivity",
+    servicePath: "/services",
+    serviceLabel: "Installation services",
   },
   {
     id: "ncc-rivers",
@@ -95,6 +96,18 @@ export const workProjects: WorkProject[] = [
     imageAlt: "Starlink dish on a residential roof in Port Harcourt",
     servicePath: "/services/residential-installation",
     serviceLabel: "Residential installation",
+  },
+  {
+    id: "trans-amadi-port-harcourt",
+    title: "Starlink installation — Trans Amadi",
+    place: "Trans Amadi, Port Harcourt",
+    summary:
+      "Installation image supplied for a Port Harcourt site in Trans Amadi. The image shows a Starlink terminal being positioned at roof level; no customer, date, performance result, or wider project scope is stated.",
+    imageSrc: "/images/PortharcourtInstallation.png",
+    imageAlt:
+      "Technician positioning a Starlink terminal beside a roof in Trans Amadi, Port Harcourt",
+    servicePath: "/services/business-connectivity",
+    serviceLabel: "Business connectivity",
   },
   {
     id: "abuja-estate",

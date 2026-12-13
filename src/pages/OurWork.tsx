@@ -24,10 +24,11 @@ export function OurWork() {
               Installation examples
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-slate-700">
-              These photographs and notes come from the DataGram installation
-              library and are shown here with permission. They record work
-              carried out under the DataGram name. They are not Skylink case
-              studies, and details the source does not give are not filled in.
+              These photographs and notes are installation references. The
+              earlier field-library records come from DataGram and are not
+              Skylink case studies. The Trans Amadi image is labelled only with
+              the Port Harcourt location and the facts supplied with it; no
+              customer, date or performance claim is added.
             </p>
             <nav aria-label="Installation example categories" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <TextLink to="/services/residential-installation">Residential</TextLink>

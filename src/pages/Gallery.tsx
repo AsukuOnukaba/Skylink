@@ -23,8 +23,9 @@ export function Gallery() {
               Installation gallery
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-700">
-              Field photographs from the DataGram library. Captions name the
-              place or operator only when the source does. See{" "}
+              Field photographs and installation references. DataGram library
+              images retain their attribution, while the Trans Amadi image is
+              labelled only with its supplied Port Harcourt location. See{" "}
               <TextLink to="/our-work">installation examples</TextLink> for the
               longer notes.
             </p>

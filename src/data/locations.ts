@@ -206,9 +206,11 @@ export const locations: LocationRecord[] = [
           "No. Port Harcourt conditions differ from more remote communities. Access, vegetation, and power are checked for the specific address.",
       },
     ],
-    imageSrc: "/images/locations/port-harcourt-home.jpeg",
+    imageSrc: "/images/PortharcourtInstallation.png",
     imageAlt:
-      "Starlink dish on a Port Harcourt residential roof, from the published installation library",
+      "Technician positioning a Starlink terminal beside a roof in Trans Amadi, Port Harcourt",
+    imageCaption:
+      "Installation image from Trans Amadi, Port Harcourt; no customer or project details are implied beyond the location shown.",
     seoTitle: "Starlink installation in Port Harcourt, Rivers State | Skylink",
     seoDescription:
       "Planning a Starlink install in Port Harcourt and Rivers State: heavy rain, humidity, tree cover, and power for homes, offices, and yards.",
