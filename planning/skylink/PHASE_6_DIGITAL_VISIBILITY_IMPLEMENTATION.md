@@ -18,7 +18,7 @@ No Bing verification token or authenticated account state is stored in this repo
 
 ## Google Business Profile
 
-GBP account state is external and is not treated as missing because Cursor cannot access it. Before editing the profile, confirm the public business name, approved phone/email, service-area wording, website URL and any verified profile URL match the website. Do not create a duplicate profile or publish an unverified address.
+Google Business Profile is confirmed completed and already in place. Keep the public business name, approved phone/email, service-area wording and website URL aligned with this site. No duplicate profile or unverified address should be created.
 
 ## Social profiles
 

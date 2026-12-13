@@ -57,7 +57,7 @@ The restricted runner reports a non-blocking Vite WebSocket `EPERM` warning on `
 1. Keep Vercel production variables owner-controlled: `VERCEL_ENV=production`, `VITE_ALLOW_INDEXING=true`, and `VITE_SITE_URL=https://www.skylink.ng`.
 2. Keep online enquiry submission disabled until recipients, provider credentials, durable handoff and an end-to-end notification test are completed. Do not enable the feature gate based only on local tests.
 3. Confirm Bing Webmaster Tools ownership and add a verification token/file through the approved deployment configuration if required; submit the sitemap from the authenticated owner account. No verification is claimed here.
-4. Confirm Google Business Profile ownership/status and keep its public name, contact and service-area wording aligned with the website. Do not create a duplicate profile.
+4. Google Business Profile is already completed. Keep its public name, contact and service-area wording aligned with the website; do not create a duplicate profile.
 5. Confirm final approval for published imagery and any future business/service claims.
 
 WhatsApp remains an operational customer contact path using the approved configured number. No social-account, Search Console or GBP settings were changed.
@@ -65,4 +65,4 @@ WhatsApp remains an operational customer contact path using the approved configu
 ## Final readiness
 
 **PASS — implementation and generated-output verification.**  
-**INCOMPLETE — operational release activation**, pending the owner-controlled enquiry-delivery and external-account actions listed above.
+**INCOMPLETE — operational release activation**, pending the owner-controlled enquiry-delivery actions and Bing verification listed above. Google Business Profile is complete.

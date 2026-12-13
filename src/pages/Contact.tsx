@@ -236,13 +236,14 @@ export function Contact() {
               <Alert
                 tone="info"
                 className="mt-5"
-                title="Online enquiry form is not available"
+                title="Contact Skylink directly"
               >
-                Online enquiry submission is not open on this website yet. No
-                enquiry is sent from this page. You can still read how we work
-                on <TextLink to="/services">Services</TextLink>,{" "}
+                Online enquiry submission is being prepared. For a quotation,
+                support question, relocation or product enquiry, please use the
+                published phone, WhatsApp or email details below. You can also
+                review <TextLink to="/services">Services</TextLink>,{" "}
                 <TextLink to="/products">Products</TextLink>, and{" "}
-                <TextLink to="/about">About</TextLink>.
+                <TextLink to="/about">About</TextLink> before you contact us.
               </Alert>
             )}
 

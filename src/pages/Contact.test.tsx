@@ -33,8 +33,8 @@ async function renderContact(
 describe("Contact customer-facing copy", () => {
   it("keeps forms disabled by default and shows the published contact channels", async () => {
     const html = await renderContact();
-    expect(html).toMatch(/Online enquiry form is not available/i);
-    expect(html).toMatch(/not open on this website yet/i);
+    expect(html).toMatch(/Contact Skylink directly/i);
+    expect(html).toMatch(/Online enquiry submission is being prepared/i);
     expect(html).not.toMatch(/type="submit"|Send quote request|Send survey/i);
     expect(html).not.toMatch(/follow up using the details you share/i);
     expect(html).not.toMatch(/\bOD-\d+\b/i);
@@ -52,7 +52,7 @@ describe("Contact customer-facing copy", () => {
     expect(html).toMatch(/Starlink Gen3 v4 Standard Dish/);
     expect(html).toMatch(/Residential installation/);
     expect(html).toMatch(/Lagos/);
-    expect(html).toMatch(/Online enquiry form is not available/i);
+    expect(html).toMatch(/Contact Skylink directly/i);
     expect(html).not.toMatch(/sample-terminal/);
   });
 
@@ -61,7 +61,7 @@ describe("Contact customer-facing copy", () => {
       "/contact?intent=quote&service=not-a-real-service&product=missing-kit",
     );
     expect(html).not.toMatch(/not-a-real-service|missing-kit/);
-    expect(html).toMatch(/Online enquiry form is not available/i);
+    expect(html).toMatch(/Contact Skylink directly/i);
   });
 
   it("renders quote, survey, and product fields when forms are enabled", async () => {

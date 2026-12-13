@@ -45,6 +45,8 @@ The canonical pages `/starlink-installation-lagos`, `/starlink-installation-abuj
 
 No enquiry-provider configuration was modified. No deployment was performed.
 
+Google Business Profile is confirmed completed and already in place. Only routine owner maintenance is required to keep its public identity and service-area wording aligned with the website.
+
 ## Remaining owner dependencies
 
 - Confirm current manufacturer specifications and product availability whenever catalogue content changes.
